@@ -15,7 +15,7 @@ Build an interactive dashboard for stakeholders
 Present insights through a report and presentation
 # Dataset
 Source: 
-Size: 20K
+Size: 4K
 Format: CSV 
 # Key Features:
 Transaction data (sales, revenue, etc.)
